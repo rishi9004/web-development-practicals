@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.6 system-ui,sans-serif; color: #24344a; background: #f1f5fa; }
+header { background: #19365a; color: white; padding: 1.5rem 5%; }
+h1, h2 { font-family: Georgia,serif; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+nav a { color: white; padding: .35rem .7rem; border-radius: 5px; text-decoration: none; }
+nav a:hover, nav a:focus-visible { background: #326496; }
+main { max-width: 1000px; margin: auto; padding: 1.5rem; }
+section { margin-bottom: 2rem; }
+.courses { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 1rem; }
+article { background: white; border: 1px solid #a8bbd2; border-radius: 10px; padding: 1.5rem; }
