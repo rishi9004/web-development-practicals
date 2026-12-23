@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { font: 1rem/1.5 system-ui,sans-serif; background: #eef4fa; color: #17324d; margin: 0; }
+main { max-width: 650px; margin: 2rem auto; padding: 1.5rem; background: white; border-radius: 12px; }
+form > label { display: block; margin: .8rem 0; }
+input:not([type=radio]), select { display: block; width: 100%; padding: .6rem; margin-top: .3rem; border: 1px solid #879ab0; border-radius: 5px; }
+fieldset { border: 1px solid #879ab0; }
+button { background: #155e75; color: white; padding: .65rem 1.2rem; border: 0; border-radius: 5px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; border: 1px solid #aab9c8; padding: .55rem; }
