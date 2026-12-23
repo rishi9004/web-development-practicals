@@ -1,0 +1,7 @@
+body { margin: 0; background: #e7f1ef; color: #183b37; font: 1rem/1.5 system-ui,sans-serif; }
+main { max-width: 480px; margin: 3rem auto; padding: 1.5rem; background: white; border-radius: 12px; }
+label { display: block; margin: .8rem 0; }
+input { display: block; width: 95%; padding: .55rem; }
+.buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+button { padding: .6rem; background: #176b60; color: white; border: 0; border-radius: 5px; cursor: pointer; }
+output { display: block; padding: .6rem; background: #e7f1ef; border-radius: 5px; }
